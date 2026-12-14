@@ -239,6 +239,20 @@ html{overflow-x:clip}html::after{opacity:.26!important}.risco svg{display:none!i
 .cp .tx strong{font-size:clamp(28px,3.2vw,54px)!important}
 }
 @media(max-width:760px){.pn.cp{height:86%!important;align-self:center}}
+
+/* fotos do casting todas do mesmo tamanho */
+.vit .nomes li .f,.vit .nomes.tudo li .f,.vit .nomes.tudo li:last-child .f,.vit .nomes.tudo li:nth-last-child(-n+3) .f{aspect-ratio:3/4!important}
+.vit .nomes .f img{width:100%;height:100%;object-fit:cover}
+/* etiqueta do hover menor */
+.f em{font-size:10.5px!important;padding:4px 7px!important;overflow-wrap:anywhere;hyphens:auto;left:8px!important;right:8px!important;bottom:8px!important;max-width:calc(100% - 16px)!important;line-height:1.25!important}
+/* baloes das pautas menores que o texto */
+.ex a{font-size:12.5px!important;padding:6px 12px!important;line-height:1.3!important}
+.ex div{gap:6px!important}
+/* menu do topo mais juntinho e menor */
+.topo nav{gap:clamp(10px,1.3vw,20px)!important}
+.topo nav a:not(.cta){font-size:15px!important}
+.topo .cta{font-size:14px!important;padding:10px 18px!important}
+.topo .lng button{font-size:12.5px!important}
 </style></head><body class="c2">
 <div class="abre" aria-hidden="true"><img data-i="img/logo-preta.png" alt=""></div><div class="cort"></div>
 <script>(function(){var a=document.querySelector('.abre');if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!location.hash)a.className='abre vai'})()</script>
